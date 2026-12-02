@@ -1,8 +1,6 @@
 # team04-project · 청년 첫 일자리의 질과 이후 노동시장 성과
 
-![status](https://img.shields.io/badge/진행-기초분석_완료·본분석_중-yellow)
-![data](https://img.shields.io/badge/자료-KLIPS-blue)
-![model](https://img.shields.io/badge/모형-확률효과_패널-informational)
+> **진행 상황** · 기초분석 완료, 본분석(RE 모형) 진행 중 &nbsp;|&nbsp; **자료** · KLIPS &nbsp;|&nbsp; **최종 갱신** · 2026-12-02
 
 P-실무프로젝트(2026-2) 4조 실증연구 저장소입니다.
 연구 설계, 데이터 가공, 분석 코드, 결과물, 발표자료와 함께 **AI를 어떻게 쓰고 검증했는지**를 기록합니다.
